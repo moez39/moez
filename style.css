@@ -1,4 +1,10 @@
-  #fo2 {
+@media (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+}
+
+#fo2 {
     font-size: 80px;
     color: white;
     display: flex;
@@ -94,4 +100,5 @@
 
   .w-30 {
     width: 30%;
+
   }
